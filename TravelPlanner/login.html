@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WanderNest Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-page">
+    <div class="login-container">
+        <h1>🍃 WanderNest</h1>
+        <p class="tagline">Your journey into nature begins here.</p>
+
+        <h2>Welcome Back!</h2>
+        <p>Login to plan your next getaway.</p>
+
+        <form id="loginForm" action="login" method="post">
+
+            <div class="role-selection">
+                <button type="button" class="role-option active" data-role="user">
+                    👤 User Login
+                </button>
+
+                <button type="button" class="role-option" data-role="admin">
+                    🛡️ Admin Login
+                </button>
+            </div>
+
+            <input type="hidden" id="loginType" name="loginType" value="user">
+
+            <label for="username">Username</label>
+            <input
+                type="text"
+                id="username"
+                name="username"
+                placeholder="Enter username"
+                required
+            >
+
+            <label for="password">Password</label>
+            <div class="password-box">
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Enter password"
+                    required
+                >
+                <button type="button" id="togglePassword">👁️</button>
+            </div>
+
+            <button type="submit">Login</button>
+            <p id="message"></p>
+
+            <p class="register-link">
+                Don't have an account?
+                <a href="register.html">Register here</a>
+            </p>
+
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
